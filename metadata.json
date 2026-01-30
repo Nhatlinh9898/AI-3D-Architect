@@ -1,0 +1,5 @@
+{
+  "name": "AI 3D Architect",
+  "description": "An AI-powered 3D scene generator that transforms text descriptions into interactive 3D environments using React Three Fiber and Gemini.",
+  "requestFramePermissions": []
+}
